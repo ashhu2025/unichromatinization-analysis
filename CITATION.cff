@@ -10,8 +10,8 @@ authors:
     given-names: "Ashraf"
     orcid: "https://orcid.org/0009-0000-8579-058X"
     email: "ashrafusm2017@gmail.com"
-repository-code: "https://github.com/ashraf-lab/unichromatinization-analysis"
-url: "https://github.com/ashraf-lab/unichromatinization-analysis"
+repository-code: "https://github.com/ashhu2025/unichromatinization-analysis"
+url: "https://github.com/ashhu2025/unichromatinization-analysis"
 abstract: >-
   Computational pipeline for identifying molecular mechanisms of 
   unichromatinization in vertebrate retinal cells. This analysis 
@@ -33,7 +33,7 @@ keywords:
   - BAF complex
 license: MIT
 version: "1.0.0"
-date-released: "2027-01-05"
+date-released: "2026-12-28"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.XXXXXXX"
