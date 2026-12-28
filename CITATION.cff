@@ -1,0 +1,118 @@
+# This CITATION.cff file tells others how to cite your work
+# Zenodo reads this file automatically when minting a DOI
+
+cff-version: 1.2.0
+title: "Unichromatinization Gene Analysis Pipeline"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Hussain"
+    given-names: "Ashraf"
+    orcid: "https://orcid.org/0009-0000-8579-058X"
+    email: "ashrafusm2017@gmail.com"
+repository-code: "https://github.com/ashraf-lab/unichromatinization-analysis"
+url: "https://github.com/ashraf-lab/unichromatinization-analysis"
+abstract: >-
+  Computational pipeline for identifying molecular mechanisms of 
+  unichromatinization in vertebrate retinal cells. This analysis 
+  identifies candidate genes responsible for the uniform chromatin 
+  architecture observed in inner retinal neurons compared to the 
+  conventional heterochromatin-euchromatin organization in photoreceptors.
+  Uses cross-species (human/mouse) single-cell RNA-seq differential 
+  expression data from CELLxGENE Census.
+keywords:
+  - chromatin
+  - retina
+  - single-cell RNA-seq
+  - differential expression
+  - bioinformatics
+  - computational biology
+  - heterochromatin
+  - HMGN proteins
+  - cohesin complex
+  - BAF complex
+license: MIT
+version: "1.0.0"
+date-released: "2027-01-05"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+    description: "Zenodo archive DOI (update after first release)"
+references:
+  - type: article
+    authors:
+      - family-names: "Cowan"
+        given-names: "Cameron S."
+      - family-names: "Renber"
+        given-names: "Magdalena"
+      - family-names: "Bhansali"
+        given-names: "Pranav"
+    title: "Cell Types of the Human Retina and Its Organoids at Single-Cell Resolution"
+    journal: "Cell"
+    year: 2020
+    volume: 182
+    issue: 6
+    pages: "1623-1640.e34"
+    doi: "10.1016/j.cell.2020.08.013"
+  - type: article
+    authors:
+      - family-names: "Lukowski"
+        given-names: "Samuel W."
+      - family-names: "Lo"
+        given-names: "Cecilia Y."
+      - family-names: "Sharov"
+        given-names: "Alexei A."
+    title: "A single-cell transcriptome atlas of the adult human retina"
+    journal: "EMBO Journal"
+    year: 2019
+    volume: 38
+    issue: 18
+    doi: "10.15252/embj.2018100811"
+  - type: article
+    authors:
+      - family-names: "Voigt"
+        given-names: "Andrew P."
+      - family-names: "Whitmore"
+        given-names: "S. Scott"
+      - family-names: "Flamme-Wiese"
+        given-names: "Megan J."
+    title: "Molecular characterization of foveal versus peripheral human retina by single-cell RNA sequencing"
+    journal: "Experimental Eye Research"
+    year: 2019
+    volume: 184
+    pages: "234-242"
+    doi: "10.1016/j.exer.2019.05.001"
+  - type: article
+    authors:
+      - family-names: "Yan"
+        given-names: "Wenjun"
+      - family-names: "Peng"
+        given-names: "Yi-Rong"
+      - family-names: "van Zyl"
+        given-names: "Tavé"
+    title: "Cell Atlas of The Human Fovea and Peripheral Retina"
+    journal: "Scientific Reports"
+    year: 2020
+    volume: 10
+    doi: "10.1038/s41598-020-66092-9"
+  - type: article
+    authors:
+      - family-names: "Sridhar"
+        given-names: "Arun"
+      - family-names: "Hoshino"
+        given-names: "Akiko"
+      - family-names: "Finkbeiner"
+        given-names: "Connor R."
+    title: "Single-Cell Transcriptomic Comparison of Human Fetal Retina, hPSC-Derived Retinal Organoids, and Long-Term Retinal Cultures"
+    journal: "Cell Reports"
+    year: 2020
+    volume: 30
+    issue: 5
+    pages: "1644-1659.e4"
+    doi: "10.1016/j.celrep.2020.01.007"
+  - type: database
+    authors:
+      - name: "Chan Zuckerberg Initiative"
+    title: "CELLxGENE Census"
+    url: "https://cellxgene.cziscience.com/"
+    year: 2024

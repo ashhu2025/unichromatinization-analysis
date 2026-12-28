@@ -1,0 +1,22 @@
+# Unichromatinization Analysis Pipeline
+# Python Dependencies
+
+# Core data manipulation
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Excel file handling
+openpyxl>=3.0.0
+
+# Optional: Statistical analysis
+scipy>=1.7.0
+
+# Optional: Gene annotation (requires internet)
+# mygene>=3.2.0
+
+# Optional: Advanced visualization
+# seaborn>=0.11.0
+# matplotlib-venn>=0.11.0
