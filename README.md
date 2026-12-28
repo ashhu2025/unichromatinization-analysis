@@ -3,7 +3,7 @@
 ## Molecular Mechanisms of Unichromatinization in Vertebrate Retinal Neurons
 
 <!-- BADGES: Update DOI badge after Zenodo release -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25731645.svg)](https://doi.org/10.5281/zenodo.25731645)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--8579--058X-green.svg)](https://orcid.org/0009-0000-8579-058X)
@@ -58,7 +58,7 @@ unichromatinization-analysis/
 
 ```bash
 # Clone the repository
-git clone https://github.com/ashraf-lab/unichromatinization-analysis.git
+git clone https://github.com/ashhu2025/unichromatinization-analysis.git
 cd unichromatinization-analysis
 
 # Create virtual environment (recommended)
@@ -181,16 +181,16 @@ If you use this pipeline, please cite:
 @software{hussain2027unichromatinization,
   author       = {Hussain, Ashraf},
   title        = {Unichromatinization Gene Analysis Pipeline},
-  year         = 2027,
+  year         = 2026,
   publisher    = {Zenodo},
   version      = {v1.0.0},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25731645},
+  url          = {https://doi.org/10.5281/zenodo.25731645}
 }
 ```
 
 **Or in text format:**
-> Hussain, A. (2027). Unichromatinization Gene Analysis Pipeline (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Hussain, A. (2026). Unichromatinization Gene Analysis Pipeline (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25731645
 
 **Original data sources:**
 - Cowan CS, et al. (2020) Cell Types of the Human Retina and Its Organoids at Single-Cell Resolution. *Cell*. DOI: [10.1016/j.cell.2020.08.013](https://doi.org/10.1016/j.cell.2020.08.013)
